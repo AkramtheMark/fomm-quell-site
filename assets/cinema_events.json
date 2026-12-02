@@ -1,18 +1,5 @@
 [
   {
-    "id": "cinema-al-corso-la-notte-delle-fragole-2100-01122026",
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "category": "cinema",
-    "date": "01/12/2026",
-    "time": "21:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/la-notte-delle-fragole/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/11/LNDF_vert_web-e1794948259618.jpg"
-  },
-  {
     "id": "cinema-al-corso-la-notte-delle-fragole-2100-02122026",
     "title": "LA NOTTE DELLE FRAGOLE",
     "category": "cinema",
@@ -44,6 +31,19 @@
     "category": "cinema",
     "date": "04/12/2026",
     "time": "21:00",
+    "location": "Al Corso (Reggio Emilia)",
+    "desc": "Proiezione cinematografica Cinema Al Corso.",
+    "link": "https://cinemaalcorso.com/la-notte-delle-fragole/",
+    "latitude": 44.698305,
+    "longitude": 10.627725,
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/11/LNDF_vert_web-e1794948259618.jpg"
+  },
+  {
+    "id": "cinema-al-corso-la-notte-delle-fragole-1930-05122026",
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "category": "cinema",
+    "date": "05/12/2026",
+    "time": "19:30",
     "location": "Al Corso (Reggio Emilia)",
     "desc": "Proiezione cinematografica Cinema Al Corso.",
     "link": "https://cinemaalcorso.com/la-notte-delle-fragole/",
@@ -143,6 +143,19 @@
     "img": "https://cinemaalcorso.com/wp-content/uploads/2026/11/IMG_0578-e1796065614281.webp"
   },
   {
+    "id": "cinema-al-corso-lorenzo--lincredibile-avventura-di-jovanotti-2100-09122026",
+    "title": "LORENZO – L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+    "category": "cinema",
+    "date": "09/12/2026",
+    "time": "21:00",
+    "location": "Al Corso (Reggio Emilia)",
+    "desc": "Proiezione cinematografica Cinema Al Corso.",
+    "link": "https://cinemaalcorso.com/lorenzo-lincredibile-avventura-di-jovanotti/",
+    "latitude": 44.698305,
+    "longitude": 10.627725,
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/LORENZO-e1796234149864.jpeg"
+  },
+  {
     "id": "cinema-al-corso-lultimo-tiziano-1830-15122026",
     "title": "L'ULTIMO TIZIANO",
     "category": "cinema",
@@ -193,19 +206,6 @@
     "latitude": 44.698305,
     "longitude": 10.627725,
     "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/cs261126_lincontro_poster-e1796135164659.jpg"
-  },
-  {
-    "id": "cinema-rosebud-il-canto-della-foresta-2100-02122026",
-    "title": "Il canto della foresta",
-    "category": "cinema",
-    "date": "02/12/2026",
-    "time": "21:00",
-    "location": "Rosebud (Reggio Emilia)",
-    "desc": "Rassegna: Prima visione | Regia: Vincent Munier",
-    "link": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/il-canto-della-foresta",
-    "latitude": 44.690805,
-    "longitude": 10.643324,
-    "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/il-canto-della-foresta/@@images/image/preview"
   },
   {
     "id": "cinema-rosebud-anteprima---il-caso-marie-claire-2100-03122026",
@@ -351,10 +351,36 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy2_of_se-domani-non-torno-evento-nazionale-al-cinema/@@images/image/preview"
   },
   {
-    "id": "cinema-olimpia-wild-horse-nine-2100-01122026",
+    "id": "cinema-rosebud-il-corsetto-1615-12122026",
+    "title": "Il corsetto",
+    "category": "cinema",
+    "date": "12/12/2026",
+    "time": "16:15",
+    "location": "Rosebud (Reggio Emilia)",
+    "desc": "Rassegna: Benvenuti a cartoonia | Regia: Louis Clichy",
+    "link": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/il-corsetto",
+    "latitude": 44.690805,
+    "longitude": 10.643324,
+    "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/il-corsetto/@@images/image/preview"
+  },
+  {
+    "id": "cinema-rosebud-il-corsetto-1000-13122026",
+    "title": "Il corsetto",
+    "category": "cinema",
+    "date": "13/12/2026",
+    "time": "10:00",
+    "location": "Rosebud (Reggio Emilia)",
+    "desc": "Rassegna: Benvenuti a cartoonia | Regia: Louis Clichy",
+    "link": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy_of_il-corsetto",
+    "latitude": 44.690805,
+    "longitude": 10.643324,
+    "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy_of_il-corsetto/@@images/image/preview"
+  },
+  {
+    "id": "cinema-olimpia-wild-horse-nine-2100-02122026",
     "title": "Wild Horse Nine",
     "category": "cinema",
-    "date": "01/12/2026",
+    "date": "02/12/2026",
     "time": "21:00",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Thriller, Commedia | Durata: 118 Minuti | Cast: Sam Rockwell, John Malkovich, Steve Buscemi, Parker Posey, Tom Waits, Mariana Di Girólamo",
@@ -362,19 +388,6 @@
     "latitude": 44.686561,
     "longitude": 10.631553,
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68581.jpg"
-  },
-  {
-    "id": "cinema-apollo-fatherland-1845-01122026",
-    "title": "Fatherland",
-    "category": "cinema",
-    "date": "01/12/2026",
-    "time": "18:45",
-    "location": "Apollo (Albinea (RE))",
-    "desc": "Genere: Drammatico, Storico, Biografico | Durata: 82 minuti | Regia: Paweł Pawlikowski",
-    "link": "http://www.cinemaapolloalbinea.it/movie/fatherland",
-    "latitude": 44.628867,
-    "longitude": 10.597505,
-    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/fatherland.jpg"
   },
   {
     "id": "cinema-apollo-fatherland-1845-02122026",
@@ -390,10 +403,36 @@
     "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/fatherland.jpg"
   },
   {
-    "id": "cinema-novecento-hexe---il-regno-delle-streghe-1830-01122026",
+    "id": "cinema-novecento-innamorarsi-e-altre-pessime-idee-1815-02122026",
+    "title": "INNAMORARSI E ALTRE PESSIME IDEE",
+    "category": "cinema",
+    "date": "02/12/2026",
+    "time": "18:15",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Simone Aleandri | DURATA: 97'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3382",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/innamorarsi.jpg"
+  },
+  {
+    "id": "cinema-novecento-innamorarsi-e-altre-pessime-idee-2100-02122026",
+    "title": "INNAMORARSI E ALTRE PESSIME IDEE",
+    "category": "cinema",
+    "date": "02/12/2026",
+    "time": "21:00",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Simone Aleandri | DURATA: 97'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3382",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/innamorarsi.jpg"
+  },
+  {
+    "id": "cinema-novecento-hexe---il-regno-delle-streghe-1830-02122026",
     "title": "HEXE - IL REGNO DELLE STREGHE",
     "category": "cinema",
-    "date": "01/12/2026",
+    "date": "02/12/2026",
     "time": "18:30",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Jason Hand | DURATA: 109'",
@@ -403,24 +442,11 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Hexe.jpg"
   },
   {
-    "id": "cinema-novecento-innamorarsi-e-altre-pessime-idee-2115-01122026",
-    "title": "INNAMORARSI E ALTRE PESSIME IDEE",
-    "category": "cinema",
-    "date": "01/12/2026",
-    "time": "21:15",
-    "location": "Novecento (Cavriago (RE))",
-    "desc": "DI: Simone Aleandri | DURATA: 97'",
-    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3382",
-    "latitude": 44.695325,
-    "longitude": 10.528341,
-    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/innamorarsi.jpg"
-  },
-  {
-    "id": "cinema-novecento-il-rumore-delle-cose-nuove-1830-01122026",
+    "id": "cinema-novecento-il-rumore-delle-cose-nuove-2100-02122026",
     "title": "IL RUMORE DELLE COSE NUOVE",
     "category": "cinema",
-    "date": "01/12/2026",
-    "time": "18:30",
+    "date": "02/12/2026",
+    "time": "21:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Paolo Genovese | DURATA: 113'",
     "link": "https://www.multisala900.it/default.php?t=scheda&fid=3439",
@@ -429,23 +455,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/ilrumore.jpg"
   },
   {
-    "id": "cinema-novecento-lorenzo---lincredibile-avventura-di-jovanotti-2100-01122026",
-    "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-    "category": "cinema",
-    "date": "01/12/2026",
-    "time": "21:00",
-    "location": "Novecento (Cavriago (RE))",
-    "desc": "DI: Dario Zonta e Carlo Zoratti | DURATA: 84'",
-    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3447",
-    "latitude": 44.695325,
-    "longitude": 10.528341,
-    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Lorenzo.jpg"
-  },
-  {
-    "id": "cinema-cinepi-la-notte-delle-fragole-2100-01122026",
+    "id": "cinema-cinepi-la-notte-delle-fragole-2100-02122026",
     "title": "La Notte delle Fragole",
     "category": "cinema",
-    "date": "01/12/2026",
+    "date": "02/12/2026",
     "time": "21:00",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia | Durata: 92 Minuti | Cast: Salvo Ficarra, Valentino Picone, Anna Foglietta, Vittoria Puccini",
@@ -455,10 +468,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68935.jpg"
   },
   {
-    "id": "cinema-cinepi-scrooge-e-gli-spiriti-del-natale-2050-01122026",
+    "id": "cinema-cinepi-scrooge-e-gli-spiriti-del-natale-2050-02122026",
     "title": "Scrooge e gli Spiriti del Natale",
     "category": "cinema",
-    "date": "01/12/2026",
+    "date": "02/12/2026",
     "time": "20:50",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Fantasy | Durata: 116 Minuti | Cast: Johnny Depp, Sam Claflin, Andrea Riseborough, Daisy Ridley, Tramell Tillman, Ian McKellen",
@@ -468,30 +481,17 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68609.jpg"
   },
   {
-    "id": "cinema-cinepi-la-citt-dei-vivi-2100-01122026",
-    "title": "La Città dei Vivi",
+    "id": "cinema-cinepi--andata-cos-2050-02122026",
+    "title": "È Andata Così",
     "category": "cinema",
-    "date": "01/12/2026",
-    "time": "21:00",
+    "date": "02/12/2026",
+    "time": "20:50",
     "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Drammatico | Durata: 104 Minuti | Cast: Valerio Mastandrea, Emanuele Maria Di Stefano, Roberta Mattei, Simona Senzacqua, Gaia Merlonghi",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22490",
+    "desc": "Genere: Drammatico, Commedia | Cast: Michele Riondino, Valentina Lodovini, Valerio Mastandrea, Indri Shiroka, Leonardo Lidi",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=21162",
     "latitude": 44.773121,
     "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68631.jpg"
-  },
-  {
-    "id": "cinema-cinema-castello-la-notte-delle-fragole-2100-01122026",
-    "title": "La Notte delle Fragole",
-    "category": "cinema",
-    "date": "01/12/2026",
-    "time": "21:00",
-    "location": "Cinema Castello (Fabbrico (RE))",
-    "desc": "Genere: Commedia | Durata: 92 Minuti | Cast: Salvo Ficarra, Valentino Picone, Anna Foglietta, Vittoria Puccini",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22883",
-    "latitude": 44.871923,
-    "longitude": 10.806653,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68935.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68256.jpg"
   },
   {
     "id": "cinema-cinema-eden-il-canto-della-foresta-2100-01122026",
@@ -687,5 +687,18 @@
     "latitude": 44.623102,
     "longitude": 10.472132,
     "img": "https://cinemaeden.org/wp-content/uploads/2026/11/HEXE_INTL_TEASER_ITALY.jpg"
+  },
+  {
+    "id": "cinema-cinema-boiardo-heart-of-the-beast---nel-profondo-selvaggio-1800-02122026",
+    "title": "Heart of the Beast - Nel Profondo Selvaggio",
+    "category": "cinema",
+    "date": "02/12/2026",
+    "time": "18:00",
+    "location": "Cinema Boiardo (Scandiano (RE))",
+    "desc": "Genere: Azione, Avventura, Drammatico, Thriller | Durata: 101 Minuti | Cast: Brad Pitt, J.K. Simmons, Anna Lambe",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22339",
+    "latitude": 44.597143,
+    "longitude": 10.686621,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68979.jpg"
   }
 ]
