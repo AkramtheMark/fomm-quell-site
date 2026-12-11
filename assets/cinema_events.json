@@ -1,16 +1,16 @@
 [
   {
-    "id": "cinema-al-corso--andata-cos-2100-10122026",
-    "title": "È ANDATA COSÌ",
+    "id": "cinema-al-corso-lorenzo--lincredibile-avventura-di-jovanotti-1915-11122026",
+    "title": "LORENZO – L'INCREDIBILE AVVENTURA DI JOVANOTTI",
     "category": "cinema",
-    "date": "10/12/2026",
-    "time": "21:00",
+    "date": "11/12/2026",
+    "time": "19:15",
     "location": "Al Corso (Reggio Emilia)",
     "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/e-andata-cosi/",
+    "link": "https://cinemaalcorso.com/lorenzo-lincredibile-avventura-di-jovanotti/",
     "latitude": 44.698305,
     "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/EandataCosi-e1796386065111.png"
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/Gemini_Generated_Image_l6g58il6g58il6g5-e1796764916959.jpeg"
   },
   {
     "id": "cinema-al-corso--andata-cos-2100-11122026",
@@ -50,19 +50,6 @@
     "latitude": 44.698305,
     "longitude": 10.627725,
     "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/EandataCosi-e1796386065111.png"
-  },
-  {
-    "id": "cinema-al-corso-lorenzo--lincredibile-avventura-di-jovanotti-1915-11122026",
-    "title": "LORENZO – L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-    "category": "cinema",
-    "date": "11/12/2026",
-    "time": "19:15",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/lorenzo-lincredibile-avventura-di-jovanotti/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/Gemini_Generated_Image_l6g58il6g58il6g5-e1796764916959.jpeg"
   },
   {
     "id": "cinema-al-corso-la-gabbianella-e-il-gatto-1730-12122026",
@@ -182,19 +169,6 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy_of_il-caso-marie-claire/@@images/image/preview"
   },
   {
-    "id": "cinema-rosebud-se-domani-non-torno-1600-11122026",
-    "title": "Se domani non torno",
-    "category": "cinema",
-    "date": "11/12/2026",
-    "time": "16:00",
-    "location": "Rosebud (Reggio Emilia)",
-    "desc": "Rassegna: Buon pomeriggio al cinema | Regia: Paola Randi",
-    "link": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy_of_se-domani-non-torno-evento-nazionale-al-cinema",
-    "latitude": 44.690805,
-    "longitude": 10.643324,
-    "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy_of_se-domani-non-torno-evento-nazionale-al-cinema/@@images/image/preview"
-  },
-  {
     "id": "cinema-rosebud-se-domani-non-torno-1800-11122026",
     "title": "Se domani non torno",
     "category": "cinema",
@@ -286,10 +260,10 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/i-swear/@@images/image/preview"
   },
   {
-    "id": "cinema-olimpia-succeder-questa-notte-2100-10122026",
+    "id": "cinema-olimpia-succeder-questa-notte-2100-11122026",
     "title": "Succederà Questa Notte",
     "category": "cinema",
-    "date": "10/12/2026",
+    "date": "11/12/2026",
     "time": "21:00",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
@@ -299,23 +273,75 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
   },
   {
-    "id": "cinema-novecento-teatro-dialettale-il-lavoro-nobilita-2100-10122026",
-    "title": "Teatro dialettale: IL LAVORO NOBILITA",
+    "id": "cinema-apollo-i-swear---pi-forte-di-me-2100-11122026",
+    "title": "I swear – È più forte di me",
     "category": "cinema",
-    "date": "10/12/2026",
+    "date": "11/12/2026",
     "time": "21:00",
-    "location": "Novecento (Cavriago (RE))",
-    "desc": "DI: Franco Roggero | DURATA: 120'",
-    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3390",
-    "latitude": 44.695325,
-    "longitude": 10.528341,
-    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-5-illavoronobilita-10-12-26.jpg"
+    "location": "Apollo (Albinea (RE))",
+    "desc": "Genere: Commedia, drammatico | Durata: 121 minuti | Regia: Kirk Jones",
+    "link": "http://www.cinemaapolloalbinea.it/movie/i_swear___pi_forte_di_me",
+    "latitude": 44.628867,
+    "longitude": 10.597505,
+    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/ISwear_LOC.jpg"
   },
   {
-    "id": "cinema-novecento-i-swear---e-piu-forte-di-me-2100-10122026",
-    "title": "I SWEAR - E' PIU' FORTE DI ME",
+    "id": "cinema-apollo-i-swear---pi-forte-di-me-1830-12122026",
+    "title": "I swear – È più forte di me",
     "category": "cinema",
-    "date": "10/12/2026",
+    "date": "12/12/2026",
+    "time": "18:30",
+    "location": "Apollo (Albinea (RE))",
+    "desc": "Genere: Commedia, drammatico | Durata: 121 minuti | Regia: Kirk Jones",
+    "link": "http://www.cinemaapolloalbinea.it/movie/i_swear___pi_forte_di_me",
+    "latitude": 44.628867,
+    "longitude": 10.597505,
+    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/ISwear_LOC.jpg"
+  },
+  {
+    "id": "cinema-apollo-i-swear---pi-forte-di-me-1530-13122026",
+    "title": "I swear – È più forte di me",
+    "category": "cinema",
+    "date": "13/12/2026",
+    "time": "15:30",
+    "location": "Apollo (Albinea (RE))",
+    "desc": "Genere: Commedia, drammatico | Durata: 121 minuti | Regia: Kirk Jones",
+    "link": "http://www.cinemaapolloalbinea.it/movie/i_swear___pi_forte_di_me",
+    "latitude": 44.628867,
+    "longitude": 10.597505,
+    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/ISwear_LOC.jpg"
+  },
+  {
+    "id": "cinema-apollo-i-swear---pi-forte-di-me-1830-14122026",
+    "title": "I swear – È più forte di me",
+    "category": "cinema",
+    "date": "14/12/2026",
+    "time": "18:30",
+    "location": "Apollo (Albinea (RE))",
+    "desc": "Genere: Commedia, drammatico | Durata: 121 minuti | Regia: Kirk Jones",
+    "link": "http://www.cinemaapolloalbinea.it/movie/i_swear___pi_forte_di_me",
+    "latitude": 44.628867,
+    "longitude": 10.597505,
+    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/ISwear_LOC.jpg"
+  },
+  {
+    "id": "cinema-novecento-succedera-questa-notte--2100-11122026",
+    "title": "SUCCEDERA' QUESTA NOTTE *",
+    "category": "cinema",
+    "date": "11/12/2026",
+    "time": "21:00",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Nanni Moretti | DURATA: 103'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3450",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-succederaquestanotte.jpg"
+  },
+  {
+    "id": "cinema-novecento-i-swear---e-piu-forte-di-me--2100-11122026",
+    "title": "I SWEAR - E' PIU' FORTE DI ME *",
+    "category": "cinema",
+    "date": "11/12/2026",
     "time": "21:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Kirk Jones | DURATA: 120'",
@@ -325,10 +351,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/iswear.jpg"
   },
   {
-    "id": "cinema-cinepi-succeder-questa-notte-2100-10122026",
+    "id": "cinema-cinepi-succeder-questa-notte-2100-11122026",
     "title": "Succederà Questa Notte",
     "category": "cinema",
-    "date": "10/12/2026",
+    "date": "11/12/2026",
     "time": "21:00",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
@@ -338,10 +364,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
   },
   {
-    "id": "cinema-cinepi-ti-presento-i-fotter-2100-10122026",
+    "id": "cinema-cinepi-ti-presento-i-fotter-2100-11122026",
     "title": "Ti Presento i Fotter",
     "category": "cinema",
-    "date": "10/12/2026",
+    "date": "11/12/2026",
     "time": "21:00",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia, Comico | Durata: 106 Minuti | Cast: Robert De Niro, Ben Stiller, Ariana Grande, Owen Wilson, Teri Polo, Blythe Danner",
@@ -351,69 +377,56 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/66975.jpg"
   },
   {
-    "id": "cinema-cinepi-fatherland-2100-10122026",
-    "title": "Fatherland",
+    "id": "cinema-cinepi-fjord-2040-11122026",
+    "title": "Fjord",
     "category": "cinema",
-    "date": "10/12/2026",
-    "time": "21:00",
+    "date": "11/12/2026",
+    "time": "20:40",
     "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Drammatico | Durata: 82 Minuti | Cast: Sandra Hüller, Hanns Zischler, August Diehl, Anna Madeley, Joanna Kulig, Devid Striesow",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22713",
+    "desc": "Genere: Drammatico | Durata: 126 Minuti | Cast: Sebastian Stan, Renate Reinsve, Giulia Nahmany, Alin Panc, Turid Rivertz Vatne, Ingvild Lien",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22778",
     "latitude": 44.773121,
     "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68676.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67491.jpg"
   },
   {
-    "id": "cinema-cinema-castello-calle-malaga-1500-10122026",
-    "title": "Calle Malaga",
+    "id": "cinema-cinema-castello-se-domani-non-torno-1600-11122026",
+    "title": "Se Domani Non Torno",
     "category": "cinema",
-    "date": "10/12/2026",
-    "time": "15:00",
+    "date": "11/12/2026",
+    "time": "16:00",
     "location": "Cinema Castello (Fabbrico (RE))",
-    "desc": "Genere: Drammatico | Durata: 116 Minuti | Cast: Marta Etura, Carmen Maura, María Alfonsa Rosso, Miguel Garcés, Ahmed Boulane, Fouad Mnebhi",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=20080",
+    "desc": "Genere: Drammatico, Biografico | Cast: Filippo Timi, Sabrina Martina, Tecla Bossi, Tommaso Allione, Linda Caridi, Elisabetta De Palo",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22189",
     "latitude": 44.871923,
     "longitude": 10.806653,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67547.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg"
   },
   {
-    "id": "cinema-cinema-castello-calle-malaga-2100-10122026",
-    "title": "Calle Malaga",
+    "id": "cinema-cinema-castello-se-domani-non-torno-1830-11122026",
+    "title": "Se Domani Non Torno",
     "category": "cinema",
-    "date": "10/12/2026",
-    "time": "21:00",
+    "date": "11/12/2026",
+    "time": "18:30",
     "location": "Cinema Castello (Fabbrico (RE))",
-    "desc": "Genere: Drammatico | Durata: 116 Minuti | Cast: Marta Etura, Carmen Maura, María Alfonsa Rosso, Miguel Garcés, Ahmed Boulane, Fouad Mnebhi",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=20080",
+    "desc": "Genere: Drammatico, Biografico | Cast: Filippo Timi, Sabrina Martina, Tecla Bossi, Tommaso Allione, Linda Caridi, Elisabetta De Palo",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22189",
     "latitude": 44.871923,
     "longitude": 10.806653,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67547.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg"
   },
   {
-    "id": "cinema-cinema-eden-dune-parte-1-2030-09122026",
-    "title": "dune parte 1",
+    "id": "cinema-cinema-castello-se-domani-non-torno-2100-11122026",
+    "title": "Se Domani Non Torno",
     "category": "cinema",
-    "date": "09/12/2026",
-    "time": "20:30",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "In vista dell’arrivo di DUNE – PARTE TRE, il 9 e il 14 dicembre riportiamo al cinema i primi due capitoli della saga.Paul Atreides, un brillante e dotato giovane nato per un grande...",
-    "link": "https://cinemaeden.org/2026/11/23/dune-parte-1/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/11/D1-D2-Re-release-Digital-Art-1080x1350-DUNE3.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-bellissima-2100-09122026",
-    "title": "BELLISSIMA",
-    "category": "cinema",
-    "date": "09/12/2026",
+    "date": "11/12/2026",
     "time": "21:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Maddalena Cecconi è una madre disposta a tutto perché la figlia di sei anni superi i provini per un film. Ma i suoi sogni e le sue ambizioni sono destinate a scontrarsi con la gret...",
-    "link": "https://cinemaeden.org/2026/11/30/bellissima/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/11/BELLISSIMA_WEB.jpg"
+    "location": "Cinema Castello (Fabbrico (RE))",
+    "desc": "Genere: Drammatico, Biografico | Cast: Filippo Timi, Sabrina Martina, Tecla Bossi, Tommaso Allione, Linda Caridi, Elisabetta De Palo",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22189",
+    "latitude": 44.871923,
+    "longitude": 10.806653,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg"
   },
   {
     "id": "cinema-cinema-eden-succedera-questa-notte-1915-07122026",
@@ -609,5 +622,31 @@
     "latitude": 44.623102,
     "longitude": 10.472132,
     "img": "https://cinemaeden.org/wp-content/uploads/2026/10/Poster_SDNT_28x40-2-scaled-1.jpg"
+  },
+  {
+    "id": "cinema-cinema-boiardo-succeder-questa-notte-1900-11122026",
+    "title": "Succederà Questa Notte",
+    "category": "cinema",
+    "date": "11/12/2026",
+    "time": "19:00",
+    "location": "Cinema Boiardo (Scandiano (RE))",
+    "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22389",
+    "latitude": 44.597143,
+    "longitude": 10.686621,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
+  },
+  {
+    "id": "cinema-cinema-boiardo-fjord-2100-11122026",
+    "title": "Fjord",
+    "category": "cinema",
+    "date": "11/12/2026",
+    "time": "21:00",
+    "location": "Cinema Boiardo (Scandiano (RE))",
+    "desc": "Genere: Drammatico | Durata: 126 Minuti | Cast: Sebastian Stan, Renate Reinsve, Giulia Nahmany, Alin Panc, Turid Rivertz Vatne, Ingvild Lien",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22778",
+    "latitude": 44.597143,
+    "longitude": 10.686621,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67491.jpg"
   }
 ]
