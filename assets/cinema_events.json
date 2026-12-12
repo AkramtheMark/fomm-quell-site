@@ -1,29 +1,29 @@
 [
   {
-    "id": "cinema-al-corso-lorenzo--lincredibile-avventura-di-jovanotti-1915-11122026",
-    "title": "LORENZO – L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+    "id": "cinema-al-corso-la-gabbianella-e-il-gatto-1730-12122026",
+    "title": "LA GABBIANELLA E IL GATTO",
     "category": "cinema",
-    "date": "11/12/2026",
-    "time": "19:15",
+    "date": "12/12/2026",
+    "time": "17:30",
     "location": "Al Corso (Reggio Emilia)",
     "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/lorenzo-lincredibile-avventura-di-jovanotti/",
+    "link": "https://cinemaalcorso.com/la-gabbianella-e-il-gatto/",
     "latitude": 44.698305,
     "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/Gemini_Generated_Image_l6g58il6g58il6g5-e1796764916959.jpeg"
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/11/IMG_0578-e1796065614281.webp"
   },
   {
-    "id": "cinema-al-corso--andata-cos-2100-11122026",
-    "title": "È ANDATA COSÌ",
+    "id": "cinema-al-corso-la-gabbianella-e-il-gatto-1500-13122026",
+    "title": "LA GABBIANELLA E IL GATTO",
     "category": "cinema",
-    "date": "11/12/2026",
-    "time": "21:00",
+    "date": "13/12/2026",
+    "time": "15:00",
     "location": "Al Corso (Reggio Emilia)",
     "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/e-andata-cosi/",
+    "link": "https://cinemaalcorso.com/la-gabbianella-e-il-gatto/",
     "latitude": 44.698305,
     "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/EandataCosi-e1796386065111.png"
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/11/IMG_0578-e1796065614281.webp"
   },
   {
     "id": "cinema-al-corso--andata-cos-1900-12122026",
@@ -50,32 +50,6 @@
     "latitude": 44.698305,
     "longitude": 10.627725,
     "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/EandataCosi-e1796386065111.png"
-  },
-  {
-    "id": "cinema-al-corso-la-gabbianella-e-il-gatto-1730-12122026",
-    "title": "LA GABBIANELLA E IL GATTO",
-    "category": "cinema",
-    "date": "12/12/2026",
-    "time": "17:30",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/la-gabbianella-e-il-gatto/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/11/IMG_0578-e1796065614281.webp"
-  },
-  {
-    "id": "cinema-al-corso-la-gabbianella-e-il-gatto-1500-13122026",
-    "title": "LA GABBIANELLA E IL GATTO",
-    "category": "cinema",
-    "date": "13/12/2026",
-    "time": "15:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/la-gabbianella-e-il-gatto/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/11/IMG_0578-e1796065614281.webp"
   },
   {
     "id": "cinema-al-corso-la-notte-delle-fragole-2100-13122026",
@@ -169,19 +143,6 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy_of_il-caso-marie-claire/@@images/image/preview"
   },
   {
-    "id": "cinema-rosebud-se-domani-non-torno-1800-11122026",
-    "title": "Se domani non torno",
-    "category": "cinema",
-    "date": "11/12/2026",
-    "time": "18:00",
-    "location": "Rosebud (Reggio Emilia)",
-    "desc": "Rassegna: Prima visione | Regia: Paola Randi",
-    "link": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy2_of_se-domani-non-torno-evento-nazionale-al-cinema",
-    "latitude": 44.690805,
-    "longitude": 10.643324,
-    "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy2_of_se-domani-non-torno-evento-nazionale-al-cinema/@@images/image/preview"
-  },
-  {
     "id": "cinema-rosebud-il-corsetto-1615-12122026",
     "title": "Il corsetto",
     "category": "cinema",
@@ -260,10 +221,23 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/i-swear/@@images/image/preview"
   },
   {
-    "id": "cinema-olimpia-succeder-questa-notte-2100-11122026",
+    "id": "cinema-olimpia-succeder-questa-notte-1830-12122026",
     "title": "Succederà Questa Notte",
     "category": "cinema",
-    "date": "11/12/2026",
+    "date": "12/12/2026",
+    "time": "18:30",
+    "location": "Olimpia (Reggio Emilia)",
+    "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/?idf=22389",
+    "latitude": 44.686561,
+    "longitude": 10.631553,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
+  },
+  {
+    "id": "cinema-olimpia-succeder-questa-notte-2100-12122026",
+    "title": "Succederà Questa Notte",
+    "category": "cinema",
+    "date": "12/12/2026",
     "time": "21:00",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
@@ -273,17 +247,17 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
   },
   {
-    "id": "cinema-apollo-i-swear---pi-forte-di-me-2100-11122026",
-    "title": "I swear – È più forte di me",
+    "id": "cinema-apollo-hexe---il-regno-delle-streghe-1600-12122026",
+    "title": "Hexe - Il regno delle streghe",
     "category": "cinema",
-    "date": "11/12/2026",
-    "time": "21:00",
+    "date": "12/12/2026",
+    "time": "16:00",
     "location": "Apollo (Albinea (RE))",
-    "desc": "Genere: Commedia, drammatico | Durata: 121 minuti | Regia: Kirk Jones",
-    "link": "http://www.cinemaapolloalbinea.it/movie/i_swear___pi_forte_di_me",
+    "desc": "Genere: Animazione, Family, Avventura, Fantasy | Durata: 109 minuti | Regia: Fawn Veerasunthorn, Jason Hand",
+    "link": "http://www.cinemaapolloalbinea.it/movie/hexe__il_regno_delle_streghe",
     "latitude": 44.628867,
     "longitude": 10.597505,
-    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/ISwear_LOC.jpg"
+    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/903915174_1114346258040887_1802963936432918093_n.jpeg"
   },
   {
     "id": "cinema-apollo-i-swear---pi-forte-di-me-1830-12122026",
@@ -325,10 +299,36 @@
     "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/ISwear_LOC.jpg"
   },
   {
-    "id": "cinema-novecento-succedera-questa-notte--2100-11122026",
+    "id": "cinema-novecento-succedera-questa-notte--1600-12122026",
     "title": "SUCCEDERA' QUESTA NOTTE *",
     "category": "cinema",
-    "date": "11/12/2026",
+    "date": "12/12/2026",
+    "time": "16:00",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Nanni Moretti | DURATA: 103'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3450",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-succederaquestanotte.jpg"
+  },
+  {
+    "id": "cinema-novecento-succedera-questa-notte--1815-12122026",
+    "title": "SUCCEDERA' QUESTA NOTTE *",
+    "category": "cinema",
+    "date": "12/12/2026",
+    "time": "18:15",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Nanni Moretti | DURATA: 103'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3450",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-succederaquestanotte.jpg"
+  },
+  {
+    "id": "cinema-novecento-succedera-questa-notte--2100-12122026",
+    "title": "SUCCEDERA' QUESTA NOTTE *",
+    "category": "cinema",
+    "date": "12/12/2026",
     "time": "21:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Nanni Moretti | DURATA: 103'",
@@ -338,10 +338,36 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-succederaquestanotte.jpg"
   },
   {
-    "id": "cinema-novecento-i-swear---e-piu-forte-di-me--2100-11122026",
+    "id": "cinema-novecento-i-swear---e-piu-forte-di-me--1600-12122026",
     "title": "I SWEAR - E' PIU' FORTE DI ME *",
     "category": "cinema",
-    "date": "11/12/2026",
+    "date": "12/12/2026",
+    "time": "16:00",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Kirk Jones | DURATA: 120'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3455",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/iswear.jpg"
+  },
+  {
+    "id": "cinema-novecento-i-swear---e-piu-forte-di-me--1830-12122026",
+    "title": "I SWEAR - E' PIU' FORTE DI ME *",
+    "category": "cinema",
+    "date": "12/12/2026",
+    "time": "18:30",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Kirk Jones | DURATA: 120'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3455",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/iswear.jpg"
+  },
+  {
+    "id": "cinema-novecento-i-swear---e-piu-forte-di-me--2100-12122026",
+    "title": "I SWEAR - E' PIU' FORTE DI ME *",
+    "category": "cinema",
+    "date": "12/12/2026",
     "time": "21:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Kirk Jones | DURATA: 120'",
@@ -351,10 +377,23 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/iswear.jpg"
   },
   {
-    "id": "cinema-cinepi-succeder-questa-notte-2100-11122026",
+    "id": "cinema-cinepi-succeder-questa-notte-1830-12122026",
     "title": "Succederà Questa Notte",
     "category": "cinema",
-    "date": "11/12/2026",
+    "date": "12/12/2026",
+    "time": "18:30",
+    "location": "Cinepiù (Correggio (RE))",
+    "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22389",
+    "latitude": 44.773121,
+    "longitude": 10.781215,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
+  },
+  {
+    "id": "cinema-cinepi-succeder-questa-notte-2100-12122026",
+    "title": "Succederà Questa Notte",
+    "category": "cinema",
+    "date": "12/12/2026",
     "time": "21:00",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
@@ -364,10 +403,23 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
   },
   {
-    "id": "cinema-cinepi-ti-presento-i-fotter-2100-11122026",
+    "id": "cinema-cinepi-hexe-il-regno-delle-streghe-1840-12122026",
+    "title": "Hexe: Il Regno delle Streghe",
+    "category": "cinema",
+    "date": "12/12/2026",
+    "time": "18:40",
+    "location": "Cinepiù (Correggio (RE))",
+    "desc": "Genere: Animazione, Avventura, Commedia, Fantasy | Durata: 109 Minuti | Cast: Hailee Steinfeld, Rashida Jones, Stephen Fry, Tracey Ullman, Walton Goggins, Jodie Foster",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22983",
+    "latitude": 44.773121,
+    "longitude": 10.781215,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67718.jpg"
+  },
+  {
+    "id": "cinema-cinepi-ti-presento-i-fotter-2100-12122026",
     "title": "Ti Presento i Fotter",
     "category": "cinema",
-    "date": "11/12/2026",
+    "date": "12/12/2026",
     "time": "21:00",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia, Comico | Durata: 106 Minuti | Cast: Robert De Niro, Ben Stiller, Ariana Grande, Owen Wilson, Teri Polo, Blythe Danner",
@@ -377,10 +429,23 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/66975.jpg"
   },
   {
-    "id": "cinema-cinepi-fjord-2040-11122026",
+    "id": "cinema-cinepi-fjord-1800-12122026",
     "title": "Fjord",
     "category": "cinema",
-    "date": "11/12/2026",
+    "date": "12/12/2026",
+    "time": "18:00",
+    "location": "Cinepiù (Correggio (RE))",
+    "desc": "Genere: Drammatico | Durata: 126 Minuti | Cast: Sebastian Stan, Renate Reinsve, Giulia Nahmany, Alin Panc, Turid Rivertz Vatne, Ingvild Lien",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22778",
+    "latitude": 44.773121,
+    "longitude": 10.781215,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67491.jpg"
+  },
+  {
+    "id": "cinema-cinepi-fjord-2040-12122026",
+    "title": "Fjord",
+    "category": "cinema",
+    "date": "12/12/2026",
     "time": "20:40",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Drammatico | Durata: 126 Minuti | Cast: Sebastian Stan, Renate Reinsve, Giulia Nahmany, Alin Panc, Turid Rivertz Vatne, Ingvild Lien",
@@ -390,23 +455,23 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67491.jpg"
   },
   {
-    "id": "cinema-cinema-castello-se-domani-non-torno-1600-11122026",
-    "title": "Se Domani Non Torno",
+    "id": "cinema-cinema-castello-hexe-il-regno-delle-streghe-2100-12122026",
+    "title": "Hexe: Il Regno delle Streghe",
     "category": "cinema",
-    "date": "11/12/2026",
-    "time": "16:00",
+    "date": "12/12/2026",
+    "time": "21:00",
     "location": "Cinema Castello (Fabbrico (RE))",
-    "desc": "Genere: Drammatico, Biografico | Cast: Filippo Timi, Sabrina Martina, Tecla Bossi, Tommaso Allione, Linda Caridi, Elisabetta De Palo",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22189",
+    "desc": "Genere: Animazione, Avventura, Commedia, Fantasy | Durata: 109 Minuti | Cast: Hailee Steinfeld, Rashida Jones, Stephen Fry, Tracey Ullman, Walton Goggins, Jodie Foster",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22983",
     "latitude": 44.871923,
     "longitude": 10.806653,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67718.jpg"
   },
   {
-    "id": "cinema-cinema-castello-se-domani-non-torno-1830-11122026",
+    "id": "cinema-cinema-castello-se-domani-non-torno-1830-12122026",
     "title": "Se Domani Non Torno",
     "category": "cinema",
-    "date": "11/12/2026",
+    "date": "12/12/2026",
     "time": "18:30",
     "location": "Cinema Castello (Fabbrico (RE))",
     "desc": "Genere: Drammatico, Biografico | Cast: Filippo Timi, Sabrina Martina, Tecla Bossi, Tommaso Allione, Linda Caridi, Elisabetta De Palo",
@@ -416,69 +481,17 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg"
   },
   {
-    "id": "cinema-cinema-castello-se-domani-non-torno-2100-11122026",
-    "title": "Se Domani Non Torno",
+    "id": "cinema-cinema-castello--andata-cos-1600-12122026",
+    "title": "È Andata Così",
     "category": "cinema",
-    "date": "11/12/2026",
-    "time": "21:00",
+    "date": "12/12/2026",
+    "time": "16:00",
     "location": "Cinema Castello (Fabbrico (RE))",
-    "desc": "Genere: Drammatico, Biografico | Cast: Filippo Timi, Sabrina Martina, Tecla Bossi, Tommaso Allione, Linda Caridi, Elisabetta De Palo",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22189",
+    "desc": "Genere: Drammatico, Commedia | Cast: Michele Riondino, Valentina Lodovini, Valerio Mastandrea, Indri Shiroka, Leonardo Lidi",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=21162",
     "latitude": 44.871923,
     "longitude": 10.806653,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-succedera-questa-notte-1915-07122026",
-    "title": "succedera' questa notte",
-    "category": "cinema",
-    "date": "07/12/2026",
-    "time": "19:15",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Oslo, Matteo sta per avere un figlio da una giovane compagna. Greta, in India, decide di lasciare chi le ha appena fatto pubblicamente una proposta di matrimonio. I due si incontre...",
-    "link": "https://cinemaeden.org/2026/11/10/succedera-questa-notte/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/11/succedera-questa-notte-2.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-succedera-questa-notte-1615-08122026",
-    "title": "succedera' questa notte",
-    "category": "cinema",
-    "date": "08/12/2026",
-    "time": "16:15",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Oslo, Matteo sta per avere un figlio da una giovane compagna. Greta, in India, decide di lasciare chi le ha appena fatto pubblicamente una proposta di matrimonio. I due si incontre...",
-    "link": "https://cinemaeden.org/2026/11/10/succedera-questa-notte/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/11/succedera-questa-notte-2.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-succedera-questa-notte-2100-10122026",
-    "title": "succedera' questa notte",
-    "category": "cinema",
-    "date": "10/12/2026",
-    "time": "21:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Oslo, Matteo sta per avere un figlio da una giovane compagna. Greta, in India, decide di lasciare chi le ha appena fatto pubblicamente una proposta di matrimonio. I due si incontre...",
-    "link": "https://cinemaeden.org/2026/11/10/succedera-questa-notte/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/11/succedera-questa-notte-2.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-succedera-questa-notte-2130-11122026",
-    "title": "succedera' questa notte",
-    "category": "cinema",
-    "date": "11/12/2026",
-    "time": "21:30",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Oslo, Matteo sta per avere un figlio da una giovane compagna. Greta, in India, decide di lasciare chi le ha appena fatto pubblicamente una proposta di matrimonio. I due si incontre...",
-    "link": "https://cinemaeden.org/2026/11/10/succedera-questa-notte/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/11/succedera-questa-notte-2.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68256.jpg"
   },
   {
     "id": "cinema-cinema-eden-succedera-questa-notte-1900-12122026",
@@ -505,32 +518,6 @@
     "latitude": 44.623102,
     "longitude": 10.472132,
     "img": "https://cinemaeden.org/wp-content/uploads/2026/11/succedera-questa-notte-2.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-il-fuoco-che-ti-porti-dentro-2115-10122026",
-    "title": "Il fuoco che ti porti dentro",
-    "category": "cinema",
-    "date": "10/12/2026",
-    "time": "21:15",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Angela Izzo è una donna, e una madre, impossibile e ingestibile, bastian contrario e contraddizione vivente, animata da uno “spirto guerrier che entro le rugge” e consumata dal di ...",
-    "link": "https://cinemaeden.org/2026/12/08/il-fuoco-che-ti-porti-dentro-2/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/locandinaILfuocochetiportidentro.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-il-fuoco-che-ti-porti-dentro-1930-11122026",
-    "title": "Il fuoco che ti porti dentro",
-    "category": "cinema",
-    "date": "11/12/2026",
-    "time": "19:30",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Angela Izzo è una donna, e una madre, impossibile e ingestibile, bastian contrario e contraddizione vivente, animata da uno “spirto guerrier che entro le rugge” e consumata dal di ...",
-    "link": "https://cinemaeden.org/2026/12/08/il-fuoco-che-ti-porti-dentro-2/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/locandinaILfuocochetiportidentro.jpg"
   },
   {
     "id": "cinema-cinema-eden-il-fuoco-che-ti-porti-dentro-2130-12122026",
@@ -585,32 +572,6 @@
     "img": "https://cinemaeden.org/wp-content/uploads/2026/11/HEXE_INTL_TEASER_ITALY.jpg"
   },
   {
-    "id": "cinema-cinema-eden-se-domani-non-torno-1900-07122026",
-    "title": "SE DOMANI NON TORNO",
-    "category": "cinema",
-    "date": "07/12/2026",
-    "time": "19:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Una famiglia come tante, che potrebbe essere la nostra. Gino Cecchettin e i suoi figli: il più piccolo Davide al liceo, la grande Elena che è all’estero a studiare e Giulia che sta...",
-    "link": "https://cinemaeden.org/2026/10/15/se-domani-non-torno/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/10/Poster_SDNT_28x40-2-scaled-1.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-se-domani-non-torno-2100-08122026",
-    "title": "SE DOMANI NON TORNO",
-    "category": "cinema",
-    "date": "08/12/2026",
-    "time": "21:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Una famiglia come tante, che potrebbe essere la nostra. Gino Cecchettin e i suoi figli: il più piccolo Davide al liceo, la grande Elena che è all’estero a studiare e Giulia che sta...",
-    "link": "https://cinemaeden.org/2026/10/15/se-domani-non-torno/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/10/Poster_SDNT_28x40-2-scaled-1.jpg"
-  },
-  {
     "id": "cinema-cinema-eden-se-domani-non-torno-1815-13122026",
     "title": "SE DOMANI NON TORNO",
     "category": "cinema",
@@ -624,11 +585,11 @@
     "img": "https://cinemaeden.org/wp-content/uploads/2026/10/Poster_SDNT_28x40-2-scaled-1.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-succeder-questa-notte-1900-11122026",
+    "id": "cinema-cinema-boiardo-succeder-questa-notte-2100-12122026",
     "title": "Succederà Questa Notte",
     "category": "cinema",
-    "date": "11/12/2026",
-    "time": "19:00",
+    "date": "12/12/2026",
+    "time": "21:00",
     "location": "Cinema Boiardo (Scandiano (RE))",
     "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22389",
@@ -637,16 +598,29 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-fjord-2100-11122026",
+    "id": "cinema-cinema-boiardo-fjord-1830-12122026",
     "title": "Fjord",
     "category": "cinema",
-    "date": "11/12/2026",
-    "time": "21:00",
+    "date": "12/12/2026",
+    "time": "18:30",
     "location": "Cinema Boiardo (Scandiano (RE))",
     "desc": "Genere: Drammatico | Durata: 126 Minuti | Cast: Sebastian Stan, Renate Reinsve, Giulia Nahmany, Alin Panc, Turid Rivertz Vatne, Ingvild Lien",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22778",
     "latitude": 44.597143,
     "longitude": 10.686621,
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67491.jpg"
+  },
+  {
+    "id": "cinema-cinema-bismantova-la-notte-delle-fragole-2100-12122026",
+    "title": "La Notte delle Fragole",
+    "category": "cinema",
+    "date": "12/12/2026",
+    "time": "21:00",
+    "location": "Cinema Bismantova (Castelnovo ne' Monti (RE))",
+    "desc": "Genere: Commedia | Durata: 92 Minuti | Cast: Salvo Ficarra, Valentino Picone, Anna Foglietta, Vittoria Puccini",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/castelnovo-ne-monti/?idf=22883",
+    "latitude": 44.437121,
+    "longitude": 10.404215,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68935.jpg"
   }
 ]
