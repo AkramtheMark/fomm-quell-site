@@ -1,94 +1,29 @@
 [
   {
-    "id": "cinema-al-corso-lincontro-2030-16122026",
-    "title": "L'INCONTRO",
-    "category": "cinema",
-    "date": "16/12/2026",
-    "time": "20:30",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/lincontro/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/cs261126_lincontro_poster-e1796135164659.jpg"
-  },
-  {
-    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-2100-17122026",
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "category": "cinema",
-    "date": "17/12/2026",
-    "time": "21:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/nella-gioia-e-nel-dolore/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/08/gioia-e-dolore-scaled-e1797265631921.jpg"
-  },
-  {
     "id": "cinema-al-corso-nella-gioia-e-nel-dolore-1830-18122026",
-    "title": "NELLA GIOIA E NEL DOLORE",
+    "title": "Nella Gioia e nel Dolore",
     "category": "cinema",
     "date": "18/12/2026",
     "time": "18:30",
     "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/nella-gioia-e-nel-dolore/",
+    "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/?idf=22534",
     "latitude": 44.698305,
     "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/08/gioia-e-dolore-scaled-e1797265631921.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
   },
   {
-    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-1600-19122026",
-    "title": "NELLA GIOIA E NEL DOLORE",
+    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-2100-18122026",
+    "title": "Nella Gioia e nel Dolore",
     "category": "cinema",
-    "date": "19/12/2026",
-    "time": "16:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/nella-gioia-e-nel-dolore/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/08/gioia-e-dolore-scaled-e1797265631921.jpg"
-  },
-  {
-    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-1600-20122026",
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "category": "cinema",
-    "date": "20/12/2026",
-    "time": "16:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/nella-gioia-e-nel-dolore/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/08/gioia-e-dolore-scaled-e1797265631921.jpg"
-  },
-  {
-    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-proiezione-speciale-con-ferzan-ozpetek-in-sala-2100-22122026",
-    "title": "NELLA GIOIA E NEL DOLORE: PROIEZIONE SPECIALE CON FERZAN OZPETEK IN SALA",
-    "category": "cinema",
-    "date": "22/12/2026",
+    "date": "18/12/2026",
     "time": "21:00",
     "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/evento-speciale-nella-gioia-e-nel-dolore-in-sala-con-ferzan-ozpetek/",
+    "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/?idf=22534",
     "latitude": 44.698305,
     "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/07/gioia_sito-e1797366993670.png"
-  },
-  {
-    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-proiezione-speciale-con-ferzan-ozpetek-in-sala-1800-22122026",
-    "title": "NELLA GIOIA E NEL DOLORE: PROIEZIONE SPECIALE CON FERZAN OZPETEK IN SALA",
-    "category": "cinema",
-    "date": "22/12/2026",
-    "time": "18:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/evento-speciale-nella-gioia-e-nel-dolore-in-sala-con-ferzan-ozpetek/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/07/gioia_sito-e1797366993670.png"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
   },
   {
     "id": "cinema-rosebud-un-talento-per-il-crimine-vedidettaglischeda-17122026",
@@ -169,10 +104,10 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/anteprima-la-bola-negra/@@images/image/preview"
   },
   {
-    "id": "cinema-olimpia-succeder-questa-notte-2100-17122026",
+    "id": "cinema-olimpia-succeder-questa-notte-2100-18122026",
     "title": "Succederà Questa Notte",
     "category": "cinema",
-    "date": "17/12/2026",
+    "date": "18/12/2026",
     "time": "21:00",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Drammatico | Durata: 103 Minuti | Cast: Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman, Elena Lietti",
@@ -180,19 +115,6 @@
     "latitude": 44.686561,
     "longitude": 10.631553,
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67475.jpg"
-  },
-  {
-    "id": "cinema-apollo-nella-gioia-e-nel-dolore-2100-17122026",
-    "title": "Nella gioia e nel dolore",
-    "category": "cinema",
-    "date": "17/12/2026",
-    "time": "21:00",
-    "location": "Apollo (Albinea (RE))",
-    "desc": "Genere: Drammatico | Durata: 135 minuti | Regia: Ferzan Özpetek",
-    "link": "http://www.cinemaapolloalbinea.it/movie/nella_gioia_e_nel_dolore",
-    "latitude": 44.628867,
-    "longitude": 10.597505,
-    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/Nella-gioia-e-nel-dolore-poster-ufficiale-scaled.jpeg"
   },
   {
     "id": "cinema-apollo-nella-gioia-e-nel-dolore-1815-18122026",
@@ -273,10 +195,23 @@
     "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/Nella-gioia-e-nel-dolore-poster-ufficiale-scaled.jpeg"
   },
   {
-    "id": "cinema-novecento-dune---parte-tre-2045-17122026",
+    "id": "cinema-novecento-avengers---doomsday-2030-18122026",
+    "title": "AVENGERS - DOOMSDAY",
+    "category": "cinema",
+    "date": "18/12/2026",
+    "time": "20:30",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Anthony Russo | DURATA: 151'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3452",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-avengers_150x215.jpg"
+  },
+  {
+    "id": "cinema-novecento-dune---parte-tre-2045-18122026",
     "title": "DUNE - PARTE TRE",
     "category": "cinema",
-    "date": "17/12/2026",
+    "date": "18/12/2026",
     "time": "20:45",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Denis Villeneuve | DURATA: 150'",
@@ -286,10 +221,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Dune3.jpg"
   },
   {
-    "id": "cinema-cinepi-avengers-doomsday-2030-17122026",
+    "id": "cinema-cinepi-avengers-doomsday-2030-18122026",
     "title": "Avengers: Doomsday",
     "category": "cinema",
-    "date": "17/12/2026",
+    "date": "18/12/2026",
     "time": "20:30",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 150 Minuti | Cast: Robert Downey Jr., Chris Evans, Anthony Mackie, Chris Hemsworth, Sebastian Stan, Vanessa Kirby",
@@ -299,10 +234,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/62160.jpg"
   },
   {
-    "id": "cinema-cinepi-dune---parte-tre-2040-17122026",
+    "id": "cinema-cinepi-dune---parte-tre-2040-18122026",
     "title": "Dune - Parte Tre",
     "category": "cinema",
-    "date": "17/12/2026",
+    "date": "18/12/2026",
     "time": "20:40",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 151 Minuti | Cast: Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh",
@@ -312,43 +247,30 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67467.jpg"
   },
   {
-    "id": "cinema-cinepi-hen---storia-di-una-gallina-2100-17122026",
-    "title": "Hen - Storia di una Gallina",
+    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-2050-18122026",
+    "title": "Nella Gioia e nel Dolore",
     "category": "cinema",
-    "date": "17/12/2026",
-    "time": "21:00",
+    "date": "18/12/2026",
+    "time": "20:50",
     "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Commedia | Durata: 96 Minuti | Cast: Yannis Kokiasmenos, Maria Diakopanayotou, Argyris Pandazaras, Antonis Kafetzopoulos, Antonis Tsiotsiopoulos",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=21720",
+    "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22534",
     "latitude": 44.773121,
     "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67707.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
   },
   {
-    "id": "cinema-cinema-castello-the-invite---il-piacere--tutto-nostro-1500-17122026",
-    "title": "The Invite - Il Piacere è tutto nostro",
+    "id": "cinema-cinema-castello-avengers-doomsday-2100-18122026",
+    "title": "Avengers: Doomsday",
     "category": "cinema",
-    "date": "17/12/2026",
-    "time": "15:00",
-    "location": "Cinema Castello (Fabbrico (RE))",
-    "desc": "Genere: Commedia, Drammatico | Durata: 107 Minuti | Cast: Edward Norton, Seth Rogen, Olivia Wilde, Penélope Cruz",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22145",
-    "latitude": 44.871923,
-    "longitude": 10.806653,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68663.jpg"
-  },
-  {
-    "id": "cinema-cinema-castello-the-invite---il-piacere--tutto-nostro-2100-17122026",
-    "title": "The Invite - Il Piacere è tutto nostro",
-    "category": "cinema",
-    "date": "17/12/2026",
+    "date": "18/12/2026",
     "time": "21:00",
     "location": "Cinema Castello (Fabbrico (RE))",
-    "desc": "Genere: Commedia, Drammatico | Durata: 107 Minuti | Cast: Edward Norton, Seth Rogen, Olivia Wilde, Penélope Cruz",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22145",
+    "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 150 Minuti | Cast: Robert Downey Jr., Chris Evans, Anthony Mackie, Chris Hemsworth, Sebastian Stan, Vanessa Kirby",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22699",
     "latitude": 44.871923,
     "longitude": 10.806653,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68663.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/62160.jpg"
   },
   {
     "id": "cinema-cinema-eden-dune--parte-3-2030-15122026",
@@ -804,5 +726,18 @@
     "latitude": 44.623102,
     "longitude": 10.472132,
     "img": "https://cinemaeden.org/wp-content/uploads/2026/12/Salute-Creativita-ufficiale-scaled.jpg"
+  },
+  {
+    "id": "cinema-cinema-boiardo-dune---parte-tre-2100-18122026",
+    "title": "Dune - Parte Tre",
+    "category": "cinema",
+    "date": "18/12/2026",
+    "time": "21:00",
+    "location": "Cinema Boiardo (Scandiano (RE))",
+    "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 151 Minuti | Cast: Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22440",
+    "latitude": 44.597143,
+    "longitude": 10.686621,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67467.jpg"
   }
 ]
