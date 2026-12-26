@@ -299,10 +299,10 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/look-back-il-nuovo-film-di-koreeda/@@images/image/preview"
   },
   {
-    "id": "cinema-olimpia-salute-1445-25122026",
+    "id": "cinema-olimpia-salute-1445-26122026",
     "title": "Salute!",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "14:45",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
@@ -312,10 +312,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-olimpia-salute-1630-25122026",
+    "id": "cinema-olimpia-salute-1630-26122026",
     "title": "Salute!",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "16:30",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
@@ -325,10 +325,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-olimpia-la-venere-elettrica-1830-25122026",
+    "id": "cinema-olimpia-la-venere-elettrica-1830-26122026",
     "title": "La Venere Elettrica",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "18:30",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Commedia | Durata: 122 Minuti | Cast: Anaïs Demoustier, Gilles Lellouche, Pio Marmaï, Vimala Pons, Gustave Kervern, Madeleine Baudot",
@@ -338,10 +338,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68652.jpg"
   },
   {
-    "id": "cinema-olimpia-la-venere-elettrica-2100-25122026",
+    "id": "cinema-olimpia-la-venere-elettrica-2100-26122026",
     "title": "La Venere Elettrica",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "21:00",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Commedia | Durata: 122 Minuti | Cast: Anaïs Demoustier, Gilles Lellouche, Pio Marmaï, Vimala Pons, Gustave Kervern, Madeleine Baudot",
@@ -349,19 +349,6 @@
     "latitude": 44.686561,
     "longitude": 10.631553,
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68652.jpg"
-  },
-  {
-    "id": "cinema-apollo-bentornati-al-sud-1845-25122026",
-    "title": "Bentornati al Sud",
-    "category": "cinema",
-    "date": "25/12/2026",
-    "time": "18:45",
-    "location": "Apollo (Albinea (RE))",
-    "desc": "Genere: Commedia | Durata: 105 minuti | Regia: Luca Miniero",
-    "link": "http://www.cinemaapolloalbinea.it/movie/bentornati_al_sud",
-    "latitude": 44.628867,
-    "longitude": 10.597505,
-    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/BaS.jpg"
   },
   {
     "id": "cinema-apollo-bentornati-al-sud-1600-26122026",
@@ -442,19 +429,6 @@
     "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/BaS.jpg"
   },
   {
-    "id": "cinema-apollo-nella-gioia-e-nel-dolore-1600-25122026",
-    "title": "Nella gioia e nel dolore",
-    "category": "cinema",
-    "date": "25/12/2026",
-    "time": "16:00",
-    "location": "Apollo (Albinea (RE))",
-    "desc": "Genere: Drammatico | Durata: 135 minuti | Regia: Ferzan Özpetek",
-    "link": "http://www.cinemaapolloalbinea.it/movie/nella_gioia_e_nel_dolore",
-    "latitude": 44.628867,
-    "longitude": 10.597505,
-    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/Nella-gioia-e-nel-dolore-poster-ufficiale-scaled.jpeg"
-  },
-  {
     "id": "cinema-apollo-nella-gioia-e-nel-dolore-1815-26122026",
     "title": "Nella gioia e nel dolore",
     "category": "cinema",
@@ -533,10 +507,23 @@
     "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/Nella-gioia-e-nel-dolore-poster-ufficiale-scaled.jpeg"
   },
   {
-    "id": "cinema-novecento-jumanji---open-world-1530-25122026",
+    "id": "cinema-novecento-jumanji---open-world-1030-26122026",
     "title": "JUMANJI - OPEN WORLD",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
+    "time": "10:30",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Jake Kasdan | DURATA: 126'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3459",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Jumanji.jpg"
+  },
+  {
+    "id": "cinema-novecento-jumanji---open-world-1530-26122026",
+    "title": "JUMANJI - OPEN WORLD",
+    "category": "cinema",
+    "date": "26/12/2026",
     "time": "15:30",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Jake Kasdan | DURATA: 126'",
@@ -546,10 +533,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Jumanji.jpg"
   },
   {
-    "id": "cinema-novecento-avengers---doomsday-1815-25122026",
+    "id": "cinema-novecento-avengers---doomsday-1815-26122026",
     "title": "AVENGERS - DOOMSDAY",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "18:15",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Anthony Russo | DURATA: 151'",
@@ -559,10 +546,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-avengers_150x215.jpg"
   },
   {
-    "id": "cinema-novecento-avengers---doomsday-2115-25122026",
+    "id": "cinema-novecento-avengers---doomsday-2115-26122026",
     "title": "AVENGERS - DOOMSDAY",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "21:15",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Anthony Russo | DURATA: 151'",
@@ -572,10 +559,23 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-avengers_150x215.jpg"
   },
   {
-    "id": "cinema-novecento-salute-1600-25122026",
+    "id": "cinema-novecento-salute-1045-26122026",
     "title": "SALUTE!",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
+    "time": "10:45",
+    "location": "Novecento (Cavriago (RE))",
+    "desc": "DI: Riccardo Milani | DURATA: 97'",
+    "link": "https://www.multisala900.it/default.php?t=scheda&fid=3458",
+    "latitude": 44.695325,
+    "longitude": 10.528341,
+    "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Salute.jpg"
+  },
+  {
+    "id": "cinema-novecento-salute-1600-26122026",
+    "title": "SALUTE!",
+    "category": "cinema",
+    "date": "26/12/2026",
     "time": "16:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Riccardo Milani | DURATA: 97'",
@@ -585,10 +585,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Salute.jpg"
   },
   {
-    "id": "cinema-novecento-salute-1830-25122026",
+    "id": "cinema-novecento-salute-1830-26122026",
     "title": "SALUTE!",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "18:30",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Riccardo Milani | DURATA: 97'",
@@ -598,10 +598,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Salute.jpg"
   },
   {
-    "id": "cinema-novecento-dune---parte-tre-2100-25122026",
+    "id": "cinema-novecento-dune---parte-tre-2100-26122026",
     "title": "DUNE - PARTE TRE",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "21:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Denis Villeneuve | DURATA: 150'",
@@ -611,10 +611,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Dune3.jpg"
   },
   {
-    "id": "cinema-cinepi-avengers-doomsday-1755-25122026",
+    "id": "cinema-cinepi-avengers-doomsday-1755-26122026",
     "title": "Avengers: Doomsday",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "17:55",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 150 Minuti | Cast: Robert Downey Jr., Chris Evans, Anthony Mackie, Chris Hemsworth, Sebastian Stan, Vanessa Kirby",
@@ -624,10 +624,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/62160.jpg"
   },
   {
-    "id": "cinema-cinepi-avengers-doomsday-2050-25122026",
+    "id": "cinema-cinepi-avengers-doomsday-2050-26122026",
     "title": "Avengers: Doomsday",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "20:50",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 150 Minuti | Cast: Robert Downey Jr., Chris Evans, Anthony Mackie, Chris Hemsworth, Sebastian Stan, Vanessa Kirby",
@@ -637,10 +637,23 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/62160.jpg"
   },
   {
-    "id": "cinema-cinepi-bentornati-al-sud-1715-25122026",
+    "id": "cinema-cinepi-bentornati-al-sud-1515-26122026",
     "title": "Bentornati al Sud",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
+    "time": "15:15",
+    "location": "Cinepiù (Correggio (RE))",
+    "desc": "Genere: Commedia | Durata: 90 Minuti | Cast: Alessandro Siani, Claudio Bisio, Angela Finocchiaro, Nunzia Schiano, Nando Paone, Salvatore Misticone",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=23075",
+    "latitude": 44.773121,
+    "longitude": 10.781215,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/65917.jpg"
+  },
+  {
+    "id": "cinema-cinepi-bentornati-al-sud-1715-26122026",
+    "title": "Bentornati al Sud",
+    "category": "cinema",
+    "date": "26/12/2026",
     "time": "17:15",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia | Durata: 90 Minuti | Cast: Alessandro Siani, Claudio Bisio, Angela Finocchiaro, Nunzia Schiano, Nando Paone, Salvatore Misticone",
@@ -650,10 +663,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/65917.jpg"
   },
   {
-    "id": "cinema-cinepi-bentornati-al-sud-2120-25122026",
+    "id": "cinema-cinepi-bentornati-al-sud-2120-26122026",
     "title": "Bentornati al Sud",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "21:20",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia | Durata: 90 Minuti | Cast: Alessandro Siani, Claudio Bisio, Angela Finocchiaro, Nunzia Schiano, Nando Paone, Salvatore Misticone",
@@ -663,11 +676,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/65917.jpg"
   },
   {
-    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-1545-25122026",
+    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-1600-26122026",
     "title": "Nella Gioia e nel Dolore",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "15:45",
+    "date": "26/12/2026",
+    "time": "16:00",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22534",
@@ -676,11 +689,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
   },
   {
-    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-2100-25122026",
+    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-1830-26122026",
     "title": "Nella Gioia e nel Dolore",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "21:00",
+    "date": "26/12/2026",
+    "time": "18:30",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22534",
@@ -689,11 +702,24 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
   },
   {
-    "id": "cinema-cinepi-jumanji-open-world-1500-25122026",
+    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-2050-26122026",
+    "title": "Nella Gioia e nel Dolore",
+    "category": "cinema",
+    "date": "26/12/2026",
+    "time": "20:50",
+    "location": "Cinepiù (Correggio (RE))",
+    "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22534",
+    "latitude": 44.773121,
+    "longitude": 10.781215,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
+  },
+  {
+    "id": "cinema-cinepi-jumanji-open-world-1530-26122026",
     "title": "Jumanji: Open World",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "15:00",
+    "date": "26/12/2026",
+    "time": "15:30",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Avventura, Fantasy, Azione | Durata: 121 Minuti | Cast: Jack Black, Dwayne Johnson, Kevin Hart, Karen Gillan, Rhys Darby, Awkwafina",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=23140",
@@ -702,10 +728,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67040.jpg"
   },
   {
-    "id": "cinema-cinepi-jumanji-open-world-1910-25122026",
+    "id": "cinema-cinepi-jumanji-open-world-1910-26122026",
     "title": "Jumanji: Open World",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "19:10",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Avventura, Fantasy, Azione | Durata: 121 Minuti | Cast: Jack Black, Dwayne Johnson, Kevin Hart, Karen Gillan, Rhys Darby, Awkwafina",
@@ -715,37 +741,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67040.jpg"
   },
   {
-    "id": "cinema-cinepi-dune---parte-tre-1515-25122026",
-    "title": "Dune - Parte Tre",
-    "category": "cinema",
-    "date": "25/12/2026",
-    "time": "15:15",
-    "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 151 Minuti | Cast: Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22440",
-    "latitude": 44.773121,
-    "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67467.jpg"
-  },
-  {
-    "id": "cinema-cinepi-dune---parte-tre-1810-25122026",
-    "title": "Dune - Parte Tre",
-    "category": "cinema",
-    "date": "25/12/2026",
-    "time": "18:10",
-    "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 151 Minuti | Cast: Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22440",
-    "latitude": 44.773121,
-    "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67467.jpg"
-  },
-  {
-    "id": "cinema-cinema-castello-avengers-doomsday-1500-25122026",
+    "id": "cinema-cinema-castello-avengers-doomsday-2100-26122026",
     "title": "Avengers: Doomsday",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "15:00",
+    "date": "26/12/2026",
+    "time": "21:00",
     "location": "Cinema Castello (Fabbrico (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 150 Minuti | Cast: Robert Downey Jr., Chris Evans, Anthony Mackie, Chris Hemsworth, Sebastian Stan, Vanessa Kirby",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=22699",
@@ -754,11 +754,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/62160.jpg"
   },
   {
-    "id": "cinema-cinema-castello-salute-1830-25122026",
+    "id": "cinema-cinema-castello-salute-1600-26122026",
     "title": "Salute!",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "18:30",
+    "date": "26/12/2026",
+    "time": "16:00",
     "location": "Cinema Castello (Fabbrico (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=23139",
@@ -767,11 +767,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinema-castello-salute-2100-25122026",
+    "id": "cinema-cinema-castello-salute-1830-26122026",
     "title": "Salute!",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "21:00",
+    "date": "26/12/2026",
+    "time": "18:30",
     "location": "Cinema Castello (Fabbrico (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/fabbrico/?idf=23139",
@@ -1170,11 +1170,11 @@
     "img": "https://cinemaeden.org/wp-content/uploads/2026/11/1080x1920.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-salute-1945-25122026",
+    "id": "cinema-cinema-boiardo-salute-1830-26122026",
     "title": "Salute!",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "19:45",
+    "date": "26/12/2026",
+    "time": "18:30",
     "location": "Cinema Boiardo (Scandiano (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23139",
@@ -1183,11 +1183,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-salute-2130-25122026",
+    "id": "cinema-cinema-boiardo-salute-2015-26122026",
     "title": "Salute!",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "21:30",
+    "date": "26/12/2026",
+    "time": "20:15",
     "location": "Cinema Boiardo (Scandiano (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23139",
@@ -1196,24 +1196,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-jumanji-open-world-1730-25122026",
-    "title": "Jumanji: Open World",
-    "category": "cinema",
-    "date": "25/12/2026",
-    "time": "17:30",
-    "location": "Cinema Boiardo (Scandiano (RE))",
-    "desc": "Genere: Avventura, Fantasy, Azione | Durata: 121 Minuti | Cast: Jack Black, Dwayne Johnson, Kevin Hart, Karen Gillan, Rhys Darby, Awkwafina",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23140",
-    "latitude": 44.597143,
-    "longitude": 10.686621,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67040.jpg"
-  },
-  {
-    "id": "cinema-cinema-boiardo-dune---parte-tre-1500-25122026",
+    "id": "cinema-cinema-boiardo-dune---parte-tre-2200-26122026",
     "title": "Dune - Parte Tre",
     "category": "cinema",
-    "date": "25/12/2026",
-    "time": "15:00",
+    "date": "26/12/2026",
+    "time": "22:00",
     "location": "Cinema Boiardo (Scandiano (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 151 Minuti | Cast: Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22440",
@@ -1222,10 +1209,36 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67467.jpg"
   },
   {
-    "id": "cinema-cinema-bismantova-salute-2100-25122026",
+    "id": "cinema-cinema-boiardo-jumanji-open-world-1600-26122026",
+    "title": "Jumanji: Open World",
+    "category": "cinema",
+    "date": "26/12/2026",
+    "time": "16:00",
+    "location": "Cinema Boiardo (Scandiano (RE))",
+    "desc": "Genere: Avventura, Fantasy, Azione | Durata: 121 Minuti | Cast: Jack Black, Dwayne Johnson, Kevin Hart, Karen Gillan, Rhys Darby, Awkwafina",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23140",
+    "latitude": 44.597143,
+    "longitude": 10.686621,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67040.jpg"
+  },
+  {
+    "id": "cinema-cinema-boiardo-la-storia-infinita-1030-26122026",
+    "title": "La Storia Infinita",
+    "category": "cinema",
+    "date": "26/12/2026",
+    "time": "10:30",
+    "location": "Cinema Boiardo (Scandiano (RE))",
+    "desc": "Genere: Fantasy | Durata: 101 Minuti | Cast: Barret Oliver, Noah Hathaway, Tami Stronach, Gerald McRaney, Sydney Bromley, Tilo Prückner",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=16711",
+    "latitude": 44.597143,
+    "longitude": 10.686621,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/5853.jpg"
+  },
+  {
+    "id": "cinema-cinema-bismantova-salute-2100-26122026",
     "title": "Salute!",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "21:00",
     "location": "Cinema Bismantova (Castelnovo ne' Monti (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
@@ -1235,10 +1248,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinema-bismantova-dune---parte-tre-1700-25122026",
+    "id": "cinema-cinema-bismantova-dune---parte-tre-1700-26122026",
     "title": "Dune - Parte Tre",
     "category": "cinema",
-    "date": "25/12/2026",
+    "date": "26/12/2026",
     "time": "17:00",
     "location": "Cinema Bismantova (Castelnovo ne' Monti (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 151 Minuti | Cast: Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Rebecca Ferguson, Florence Pugh",
