@@ -1,29 +1,42 @@
 [
   {
-    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-1830-31122027",
-    "title": "NELLA GIOIA E NEL DOLORE",
+    "id": "cinema-al-corso-bentornati-al-sud-1500-02012027",
+    "title": "BENTORNATI AL SUD",
     "category": "cinema",
-    "date": "31/12/2027",
-    "time": "18:30",
+    "date": "02/01/2027",
+    "time": "15:00",
     "location": "Al Corso (Reggio Emilia)",
     "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/nella-gioia-e-nel-dolore-3/",
+    "link": "https://cinemaalcorso.com/bentornati-al-sud/",
     "latitude": 44.698305,
     "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/08/gioia-e-dolore-scaled-e1797265631921.jpg"
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/BaS-scaled-e1798061279275.jpg"
   },
   {
-    "id": "cinema-al-corso-nella-gioia-e-nel-dolore-1645-01012027",
-    "title": "NELLA GIOIA E NEL DOLORE",
+    "id": "cinema-al-corso-bentornati-al-sud-1500-03012027",
+    "title": "BENTORNATI AL SUD",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "16:45",
+    "date": "03/01/2027",
+    "time": "15:00",
     "location": "Al Corso (Reggio Emilia)",
     "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/nella-gioia-e-nel-dolore-3/",
+    "link": "https://cinemaalcorso.com/bentornati-al-sud/",
     "latitude": 44.698305,
     "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/08/gioia-e-dolore-scaled-e1797265631921.jpg"
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/BaS-scaled-e1798061279275.jpg"
+  },
+  {
+    "id": "cinema-al-corso-bentornati-al-sud-2100-04012027",
+    "title": "BENTORNATI AL SUD",
+    "category": "cinema",
+    "date": "04/01/2027",
+    "time": "21:00",
+    "location": "Al Corso (Reggio Emilia)",
+    "desc": "Proiezione cinematografica Cinema Al Corso.",
+    "link": "https://cinemaalcorso.com/bentornati-al-sud/",
+    "latitude": 44.698305,
+    "longitude": 10.627725,
+    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/BaS-scaled-e1798061279275.jpg"
   },
   {
     "id": "cinema-al-corso-nella-gioia-e-nel-dolore-1645-02012027",
@@ -63,58 +76,6 @@
     "latitude": 44.698305,
     "longitude": 10.627725,
     "img": "https://cinemaalcorso.com/wp-content/uploads/2026/08/gioia-e-dolore-scaled-e1797265631921.jpg"
-  },
-  {
-    "id": "cinema-al-corso-bentornati-al-sud-2100-31122027",
-    "title": "BENTORNATI AL SUD",
-    "category": "cinema",
-    "date": "31/12/2027",
-    "time": "21:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/bentornati-al-sud/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/BaS-scaled-e1798061279275.jpg"
-  },
-  {
-    "id": "cinema-al-corso-bentornati-al-sud-1500-01012027",
-    "title": "BENTORNATI AL SUD",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "15:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/bentornati-al-sud/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/BaS-scaled-e1798061279275.jpg"
-  },
-  {
-    "id": "cinema-al-corso-bentornati-al-sud-1500-02012027",
-    "title": "BENTORNATI AL SUD",
-    "category": "cinema",
-    "date": "02/01/2027",
-    "time": "15:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/bentornati-al-sud/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/BaS-scaled-e1798061279275.jpg"
-  },
-  {
-    "id": "cinema-al-corso-bentornati-al-sud-1500-03012027",
-    "title": "BENTORNATI AL SUD",
-    "category": "cinema",
-    "date": "03/01/2027",
-    "time": "15:00",
-    "location": "Al Corso (Reggio Emilia)",
-    "desc": "Proiezione cinematografica Cinema Al Corso.",
-    "link": "https://cinemaalcorso.com/bentornati-al-sud/",
-    "latitude": 44.698305,
-    "longitude": 10.627725,
-    "img": "https://cinemaalcorso.com/wp-content/uploads/2026/12/BaS-scaled-e1798061279275.jpg"
   },
   {
     "id": "cinema-rosebud-un-talento-per-il-crimine-vedidettaglischeda-30122026",
@@ -273,11 +234,11 @@
     "img": "https://rosebud.comune.re.it/la-programmazione/prossimamente-al-cinema/copy_of_il-canto-della-foresta/@@images/image/preview"
   },
   {
-    "id": "cinema-olimpia-salute-1445-01012027",
+    "id": "cinema-olimpia-salute-2100-02012027",
     "title": "Salute!",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "14:45",
+    "date": "02/01/2027",
+    "time": "21:00",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/?idf=23139",
@@ -286,23 +247,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-olimpia-salute-1630-01012027",
-    "title": "Salute!",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "16:30",
-    "location": "Olimpia (Reggio Emilia)",
-    "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/?idf=23139",
-    "latitude": 44.686561,
-    "longitude": 10.631553,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
-  },
-  {
-    "id": "cinema-olimpia-la-venere-elettrica-1830-01012027",
+    "id": "cinema-olimpia-la-venere-elettrica-1830-02012027",
     "title": "La Venere Elettrica",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "18:30",
     "location": "Olimpia (Reggio Emilia)",
     "desc": "Genere: Commedia | Durata: 122 Minuti | Cast: Anaïs Demoustier, Gilles Lellouche, Pio Marmaï, Vimala Pons, Gustave Kervern, Madeleine Baudot",
@@ -310,32 +258,6 @@
     "latitude": 44.686561,
     "longitude": 10.631553,
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68652.jpg"
-  },
-  {
-    "id": "cinema-olimpia-la-venere-elettrica-2100-01012027",
-    "title": "La Venere Elettrica",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "21:00",
-    "location": "Olimpia (Reggio Emilia)",
-    "desc": "Genere: Commedia | Durata: 122 Minuti | Cast: Anaïs Demoustier, Gilles Lellouche, Pio Marmaï, Vimala Pons, Gustave Kervern, Madeleine Baudot",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/?idf=22876",
-    "latitude": 44.686561,
-    "longitude": 10.631553,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68652.jpg"
-  },
-  {
-    "id": "cinema-apollo-bentornati-al-sud-1600-01012027",
-    "title": "Bentornati al Sud",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "16:00",
-    "location": "Apollo (Albinea (RE))",
-    "desc": "Genere: Commedia | Durata: 105 minuti | Regia: Luca Miniero",
-    "link": "http://www.cinemaapolloalbinea.it/movie/bentornati_al_sud",
-    "latitude": 44.628867,
-    "longitude": 10.597505,
-    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/BaS.jpg"
   },
   {
     "id": "cinema-apollo-bentornati-al-sud-1600-02012027",
@@ -403,19 +325,6 @@
     "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/BaS.jpg"
   },
   {
-    "id": "cinema-apollo-nella-gioia-e-nel-dolore-1815-01012027",
-    "title": "Nella gioia e nel dolore",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "18:15",
-    "location": "Apollo (Albinea (RE))",
-    "desc": "Genere: Drammatico | Durata: 135 minuti | Regia: Ferzan Özpetek",
-    "link": "http://www.cinemaapolloalbinea.it/movie/nella_gioia_e_nel_dolore",
-    "latitude": 44.628867,
-    "longitude": 10.597505,
-    "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/Nella-gioia-e-nel-dolore-poster-ufficiale-scaled.jpeg"
-  },
-  {
     "id": "cinema-apollo-nella-gioia-e-nel-dolore-1815-02012027",
     "title": "Nella gioia e nel dolore",
     "category": "cinema",
@@ -481,10 +390,10 @@
     "img": "https://cinemapollo-static.s3.amazonaws.com/static/img/posters/Nella-gioia-e-nel-dolore-poster-ufficiale-scaled.jpeg"
   },
   {
-    "id": "cinema-novecento-angry-birds-3---terremoto-in-famiglia-1600-01012027",
+    "id": "cinema-novecento-angry-birds-3---terremoto-in-famiglia-1600-02012027",
     "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "16:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: John Rice | DURATA: 98'",
@@ -494,10 +403,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-AngryBirds.jpg"
   },
   {
-    "id": "cinema-novecento-rocky-sono-io-1815-01012027",
+    "id": "cinema-novecento-rocky-sono-io-1815-02012027",
     "title": "ROCKY SONO IO",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "18:15",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Peter Farrelly | DURATA: 128'",
@@ -507,10 +416,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-RockySonoIo.jpg"
   },
   {
-    "id": "cinema-novecento-rocky-sono-io-2100-01012027",
+    "id": "cinema-novecento-rocky-sono-io-2100-02012027",
     "title": "ROCKY SONO IO",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "21:00",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Peter Farrelly | DURATA: 128'",
@@ -520,10 +429,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-RockySonoIo.jpg"
   },
   {
-    "id": "cinema-novecento-salute-1630-01012027",
+    "id": "cinema-novecento-salute-1630-02012027",
     "title": "SALUTE!",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "16:30",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Riccardo Milani | DURATA: 97'",
@@ -533,10 +442,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Salute.jpg"
   },
   {
-    "id": "cinema-novecento-salute-1845-01012027",
+    "id": "cinema-novecento-salute-1845-02012027",
     "title": "SALUTE!",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "18:45",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Riccardo Milani | DURATA: 97'",
@@ -546,10 +455,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Salute.jpg"
   },
   {
-    "id": "cinema-novecento-salute-2115-01012027",
+    "id": "cinema-novecento-salute-2115-02012027",
     "title": "SALUTE!",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "21:15",
     "location": "Novecento (Cavriago (RE))",
     "desc": "DI: Riccardo Milani | DURATA: 97'",
@@ -559,36 +468,10 @@
     "img": "https://www.multisala900.it/site/multisala900new_webprofessional_it/cinema/film/M-Salute.jpg"
   },
   {
-    "id": "cinema-cinepi-bentornati-al-sud-1515-01012027",
+    "id": "cinema-cinepi-bentornati-al-sud-2120-02012027",
     "title": "Bentornati al Sud",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "15:15",
-    "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Commedia | Durata: 90 Minuti | Cast: Alessandro Siani, Claudio Bisio, Angela Finocchiaro, Nunzia Schiano, Nando Paone, Salvatore Misticone",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=23075",
-    "latitude": 44.773121,
-    "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/65917.jpg"
-  },
-  {
-    "id": "cinema-cinepi-bentornati-al-sud-1715-01012027",
-    "title": "Bentornati al Sud",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "17:15",
-    "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Commedia | Durata: 90 Minuti | Cast: Alessandro Siani, Claudio Bisio, Angela Finocchiaro, Nunzia Schiano, Nando Paone, Salvatore Misticone",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=23075",
-    "latitude": 44.773121,
-    "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/65917.jpg"
-  },
-  {
-    "id": "cinema-cinepi-bentornati-al-sud-2120-01012027",
-    "title": "Bentornati al Sud",
-    "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "21:20",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia | Durata: 90 Minuti | Cast: Alessandro Siani, Claudio Bisio, Angela Finocchiaro, Nunzia Schiano, Nando Paone, Salvatore Misticone",
@@ -598,11 +481,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/65917.jpg"
   },
   {
-    "id": "cinema-cinepi-salute-1720-01012027",
+    "id": "cinema-cinepi-salute-1730-02012027",
     "title": "Salute!",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "17:20",
+    "date": "02/01/2027",
+    "time": "17:30",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=23139",
@@ -611,10 +494,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinepi-salute-1910-01012027",
+    "id": "cinema-cinepi-salute-1910-02012027",
     "title": "Salute!",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "19:10",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
@@ -624,10 +507,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinepi-jumanji-open-world-1910-01012027",
+    "id": "cinema-cinepi-jumanji-open-world-1910-02012027",
     "title": "Jumanji: Open World",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "19:10",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Avventura, Fantasy, Azione | Durata: 121 Minuti | Cast: Jack Black, Dwayne Johnson, Kevin Hart, Karen Gillan, Rhys Darby, Awkwafina",
@@ -637,23 +520,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67040.jpg"
   },
   {
-    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-1545-01012027",
-    "title": "Nella Gioia e nel Dolore",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "15:45",
-    "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22534",
-    "latitude": 44.773121,
-    "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
-  },
-  {
-    "id": "cinema-cinepi-avengers-doomsday-2040-01012027",
+    "id": "cinema-cinepi-avengers-doomsday-2040-02012027",
     "title": "Avengers: Doomsday",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "20:40",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Azione, Avventura, Fantascienza | Durata: 150 Minuti | Cast: Robert Downey Jr., Chris Evans, Anthony Mackie, Chris Hemsworth, Sebastian Stan, Vanessa Kirby",
@@ -663,11 +533,24 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/62160.jpg"
   },
   {
-    "id": "cinema-cinepi-angry-birds-3---terremoto-in-famiglia-1530-01012027",
+    "id": "cinema-cinepi-nella-gioia-e-nel-dolore-1750-02012027",
+    "title": "Nella Gioia e nel Dolore",
+    "category": "cinema",
+    "date": "02/01/2027",
+    "time": "17:50",
+    "location": "Cinepiù (Correggio (RE))",
+    "desc": "Genere: Drammatico | Cast: Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre, Mara Venier, Geppi Cucciari",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=22534",
+    "latitude": 44.773121,
+    "longitude": 10.781215,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68817.jpg"
+  },
+  {
+    "id": "cinema-cinepi-angry-birds-3---terremoto-in-famiglia-1720-02012027",
     "title": "Angry Birds 3 - Terremoto in Famiglia",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "15:30",
+    "date": "02/01/2027",
+    "time": "17:20",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Animazione, Avventura, Azione | Durata: 98 Minuti | Cast: Emma Myers, Lily James, Danny McBride, Keke Palmer, Rachel Bloom, Jason Sudeikis",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=23243",
@@ -676,23 +559,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67058.jpg"
   },
   {
-    "id": "cinema-cinepi-werwulf-1820-01012027",
+    "id": "cinema-cinepi-werwulf-2100-02012027",
     "title": "Werwulf",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "18:20",
-    "location": "Cinepiù (Correggio (RE))",
-    "desc": "Genere: Drammatico, Horror | Durata: 120 Minuti | Cast: Bodhi Rae Breathnach, Aaron Taylor-Johnson, Willem Dafoe, Ralph Ineson, Lily-Rose Depp, Kate Dickie",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/correggio/?idf=23005",
-    "latitude": 44.773121,
-    "longitude": 10.781215,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69057.jpg"
-  },
-  {
-    "id": "cinema-cinepi-werwulf-2100-01012027",
-    "title": "Werwulf",
-    "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "21:00",
     "location": "Cinepiù (Correggio (RE))",
     "desc": "Genere: Drammatico, Horror | Durata: 120 Minuti | Cast: Bodhi Rae Breathnach, Aaron Taylor-Johnson, Willem Dafoe, Ralph Ineson, Lily-Rose Depp, Kate Dickie",
@@ -702,10 +572,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69057.jpg"
   },
   {
-    "id": "cinema-cinema-castello-salute-1830-01012027",
+    "id": "cinema-cinema-castello-salute-1830-02012027",
     "title": "Salute!",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "18:30",
     "location": "Cinema Castello (Fabbrico (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
@@ -715,10 +585,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinema-castello-rocky-sono-io-2100-01012027",
+    "id": "cinema-cinema-castello-rocky-sono-io-2100-02012027",
     "title": "Rocky Sono Io",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "21:00",
     "location": "Cinema Castello (Fabbrico (RE))",
     "desc": "Genere: Biografico, Drammatico | Durata: 128 Minuti | Cast: Anthony Ippolito, Toby Kebbell, AnnaSophia Robb, Stephan James, Matt Dillon, Erik Palladino",
@@ -728,10 +598,10 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67060.jpg"
   },
   {
-    "id": "cinema-cinema-castello-angry-birds-3---terremoto-in-famiglia-1600-01012027",
+    "id": "cinema-cinema-castello-angry-birds-3---terremoto-in-famiglia-1600-02012027",
     "title": "Angry Birds 3 - Terremoto in Famiglia",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "16:00",
     "location": "Cinema Castello (Fabbrico (RE))",
     "desc": "Genere: Animazione, Avventura, Azione | Durata: 98 Minuti | Cast: Emma Myers, Lily James, Danny McBride, Keke Palmer, Rachel Bloom, Jason Sudeikis",
@@ -739,32 +609,6 @@
     "latitude": 44.871923,
     "longitude": 10.806653,
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67058.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-angry-birds-3--terremoto-in-famiglia-1715-31122027",
-    "title": "angry birds 3 – TERREMOTO IN FAMIGLIA",
-    "category": "cinema",
-    "date": "31/12/2027",
-    "time": "17:15",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Questo Capodanno, l’eroe più irascibile di sempre dovrà affrontare la sfida più grande della sua vita: diventare padre… mentre cerca di salvare il mondo!...",
-    "link": "https://cinemaeden.org/2026/12/16/angry-birds-3/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/AngryBirds_onesheet_IT-scaled.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-angry-birds-3--terremoto-in-famiglia-1545-01012027",
-    "title": "angry birds 3 – TERREMOTO IN FAMIGLIA",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "15:45",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Questo Capodanno, l’eroe più irascibile di sempre dovrà affrontare la sfida più grande della sua vita: diventare padre… mentre cerca di salvare il mondo!...",
-    "link": "https://cinemaeden.org/2026/12/16/angry-birds-3/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/AngryBirds_onesheet_IT-scaled.jpg"
   },
   {
     "id": "cinema-cinema-eden-angry-birds-3--terremoto-in-famiglia-1645-02012027",
@@ -832,32 +676,6 @@
     "img": "https://cinemaeden.org/wp-content/uploads/2026/12/AngryBirds_onesheet_IT-scaled.jpg"
   },
   {
-    "id": "cinema-cinema-eden-rocky-sono-io-2100-31122027",
-    "title": "rocky sono io",
-    "category": "cinema",
-    "date": "31/12/2027",
-    "time": "21:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "A metà degli anni Settanta, Stallone è un attore sconosciuto e in difficoltà economica, segnato da una lieve paralisi facciale e da un difetto di pronuncia. Convinto di dover non s...",
-    "link": "https://cinemaeden.org/2026/12/16/rocky-sono-io/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/RockySonoIo_onesheet_Def-scaled.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-rocky-sono-io-1800-01012027",
-    "title": "rocky sono io",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "18:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "A metà degli anni Settanta, Stallone è un attore sconosciuto e in difficoltà economica, segnato da una lieve paralisi facciale e da un difetto di pronuncia. Convinto di dover non s...",
-    "link": "https://cinemaeden.org/2026/12/16/rocky-sono-io/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/RockySonoIo_onesheet_Def-scaled.jpg"
-  },
-  {
     "id": "cinema-cinema-eden-rocky-sono-io-1845-02012027",
     "title": "rocky sono io",
     "category": "cinema",
@@ -923,32 +741,6 @@
     "img": "https://cinemaeden.org/wp-content/uploads/2026/12/RockySonoIo_onesheet_Def-scaled.jpg"
   },
   {
-    "id": "cinema-cinema-eden-jumanji--open-world-1700-31122027",
-    "title": "jumanji – OPEN WORLD",
-    "category": "cinema",
-    "date": "31/12/2027",
-    "time": "17:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Spencer, Fridge, Bethany e Martha hanno già affrontato in passato le pericolose insidie di Jumanji, ma questa volta è il gioco a uscire dalla console: Bravestone, Shelly, Topo e Ru...",
-    "link": "https://cinemaeden.org/2026/12/15/jumanji/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/JM3_INTL_Online_1080x1350_Totem_No-IPF_03.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-jumanji--open-world-1600-01012027",
-    "title": "jumanji – OPEN WORLD",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "16:00",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Spencer, Fridge, Bethany e Martha hanno già affrontato in passato le pericolose insidie di Jumanji, ma questa volta è il gioco a uscire dalla console: Bravestone, Shelly, Topo e Ru...",
-    "link": "https://cinemaeden.org/2026/12/15/jumanji/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/JM3_INTL_Online_1080x1350_Totem_No-IPF_03.jpg"
-  },
-  {
     "id": "cinema-cinema-eden-jumanji--open-world-1700-02012027",
     "title": "jumanji – OPEN WORLD",
     "category": "cinema",
@@ -999,32 +791,6 @@
     "latitude": 44.623102,
     "longitude": 10.472132,
     "img": "https://cinemaeden.org/wp-content/uploads/2026/12/JM3_INTL_Online_1080x1350_Totem_No-IPF_03.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-salute-2115-31122027",
-    "title": "salute!",
-    "category": "cinema",
-    "date": "31/12/2027",
-    "time": "21:15",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che sifa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion chetrasporta zam...",
-    "link": "https://cinemaeden.org/2026/12/11/salute/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/Salute-Creativita-ufficiale-scaled.jpg"
-  },
-  {
-    "id": "cinema-cinema-eden-salute-1830-01012027",
-    "title": "salute!",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "18:30",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che sifa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion chetrasporta zam...",
-    "link": "https://cinemaeden.org/2026/12/11/salute/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/12/Salute-Creativita-ufficiale-scaled.jpg"
   },
   {
     "id": "cinema-cinema-eden-salute-1930-02012027",
@@ -1092,24 +858,11 @@
     "img": "https://cinemaeden.org/wp-content/uploads/2026/12/Salute-Creativita-ufficiale-scaled.jpg"
   },
   {
-    "id": "cinema-cinema-eden-avengers--doomsday-2030-01012027",
-    "title": "avengers – DOOMSDAY",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "20:30",
-    "location": "Cinema Eden (Quattro Castella (RE))",
-    "desc": "In Avengers: Doomsday gli amati eroi provenienti da tre distinti universi si ritroveranno su una rotta di collisione mortale e dovranno affrontare una minaccia senza precedenti, ca...",
-    "link": "https://cinemaeden.org/2026/11/15/avengers/",
-    "latitude": 44.623102,
-    "longitude": 10.472132,
-    "img": "https://cinemaeden.org/wp-content/uploads/2026/11/AvengersDoomsday_Teaser-4x5-1.jpg"
-  },
-  {
-    "id": "cinema-cinema-boiardo-salute-1815-01012027",
+    "id": "cinema-cinema-boiardo-salute-1745-02012027",
     "title": "Salute!",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "18:15",
+    "date": "02/01/2027",
+    "time": "17:45",
     "location": "Cinema Boiardo (Scandiano (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23139",
@@ -1118,11 +871,11 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-salute-2000-01012027",
+    "id": "cinema-cinema-boiardo-salute-1930-02012027",
     "title": "Salute!",
     "category": "cinema",
-    "date": "01/01/2027",
-    "time": "20:00",
+    "date": "02/01/2027",
+    "time": "19:30",
     "location": "Cinema Boiardo (Scandiano (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
     "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23139",
@@ -1131,36 +884,36 @@
     "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-la-venere-elettrica-1600-01012027",
-    "title": "La Venere Elettrica",
+    "id": "cinema-cinema-boiardo-rocky-sono-io-2115-02012027",
+    "title": "Rocky Sono Io",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
+    "time": "21:15",
+    "location": "Cinema Boiardo (Scandiano (RE))",
+    "desc": "Genere: Biografico, Drammatico | Durata: 128 Minuti | Cast: Anthony Ippolito, Toby Kebbell, AnnaSophia Robb, Stephan James, Matt Dillon, Erik Palladino",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23197",
+    "latitude": 44.597143,
+    "longitude": 10.686621,
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67060.jpg"
+  },
+  {
+    "id": "cinema-cinema-boiardo-angry-birds-3---terremoto-in-famiglia-1600-02012027",
+    "title": "Angry Birds 3 - Terremoto in Famiglia",
+    "category": "cinema",
+    "date": "02/01/2027",
     "time": "16:00",
     "location": "Cinema Boiardo (Scandiano (RE))",
-    "desc": "Genere: Commedia | Durata: 122 Minuti | Cast: Anaïs Demoustier, Gilles Lellouche, Pio Marmaï, Vimala Pons, Gustave Kervern, Madeleine Baudot",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22876",
+    "desc": "Genere: Animazione, Avventura, Azione | Durata: 98 Minuti | Cast: Emma Myers, Lily James, Danny McBride, Keke Palmer, Rachel Bloom, Jason Sudeikis",
+    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=23243",
     "latitude": 44.597143,
     "longitude": 10.686621,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/68652.jpg"
+    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/67058.jpg"
   },
   {
-    "id": "cinema-cinema-boiardo-un-talento-per-il-crimine-2145-01012027",
-    "title": "Un Talento per il Crimine",
-    "category": "cinema",
-    "date": "01/01/2027",
-    "time": "21:45",
-    "location": "Cinema Boiardo (Scandiano (RE))",
-    "desc": "Genere: Thriller, Giallo, Drammatico, Biografico | Durata: 106 Minuti | Cast: Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner, Bríd Brennan",
-    "link": "https://www.comingsoon.it/cinema/reggio-emilia/scandiano/?idf=22585",
-    "latitude": 44.597143,
-    "longitude": 10.686621,
-    "img": "https://mr.comingsoon.it/imgdb/locandine/235x336/69163.jpg"
-  },
-  {
-    "id": "cinema-cinema-bismantova-salute-2100-01012027",
+    "id": "cinema-cinema-bismantova-salute-2100-02012027",
     "title": "Salute!",
     "category": "cinema",
-    "date": "01/01/2027",
+    "date": "02/01/2027",
     "time": "21:00",
     "location": "Cinema Bismantova (Castelnovo ne' Monti (RE))",
     "desc": "Genere: Commedia | Durata: 97 Minuti | Cast: Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone",
